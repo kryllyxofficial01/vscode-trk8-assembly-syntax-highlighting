@@ -32,4 +32,4 @@ jobs:
           path: trk8-assembly.vsix
 
       - name: Publish to Visual Studio Marketplace
-        run: npx --yes @vscode/vsce publish --packagePath trk8-assembly.vsix
+        run: npx --yes @vscode/vsce publish --oidc --packagePath trk8-assembly.vsix
