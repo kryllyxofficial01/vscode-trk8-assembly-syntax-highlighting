@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "TRK8 Assembly",
+  "scopeName": "source.trk8",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#labels" },
+    { "include": "#label-refs" },
+    { "include": "#registers" },
+    { "include": "#immediates" },
+    { "include": "#instructions" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.semicolon.trk8",
+          "match": ";.*$"
+        }
+      ]
+    },
+    "labels": {
+      "patterns": [
+        {
+          "name": "entity.name.function.label.trk8",
+          "match": "^\\s*[A-Za-z_][A-Za-z0-9_]*\\s*:"
+        }
+      ]
+    },
+    "label-refs": {
+      "patterns": [
+        {
+          "name": "variable.other.label.trk8",
+          "match": "\\.[A-Za-z_][A-Za-z0-9_]*"
+        }
+      ]
+    },
+    "registers": {
+      "patterns": [
+        {
+          "name": "variable.language.register.trk8",
+          "match": "(?i)%(?:a|b|c|x|sp|f|al|ah|pcl|pch)\\b"
+        }
+      ]
+    },
+    "immediates": {
+      "patterns": [
+        {
+          "name": "constant.numeric.hex.trk8",
+          "match": "!(?i:0x[0-9a-f]+)\\b"
+        },
+        {
+          "name": "constant.numeric.binary.trk8",
+          "match": "!(?i:0b[01]+)\\b"
+        },
+        {
+          "name": "constant.numeric.decimal.trk8",
+          "match": "![0-9]+\\b"
+        }
+      ]
+    },
+    "instructions": {
+      "patterns": [
+        {
+          "name": "keyword.control.flow.trk8",
+          "match": "(?i)\\b(?:jmp|bne|bca|bze|hlt)\\b"
+        },
+        {
+          "name": "keyword.operator.word.trk8",
+          "match": "(?i)\\b(?:mov|lda|stb|ldb|push|pop|adc|and|or|not|cmp|nop)\\b"
+        }
+      ]
+    }
+  }
+}
