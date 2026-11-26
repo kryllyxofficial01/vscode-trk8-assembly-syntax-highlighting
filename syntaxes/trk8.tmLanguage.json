@@ -22,7 +22,7 @@
     "labels": {
       "patterns": [
         {
-          "name": "constant.other.label.trk8",
+          "name": "variable.name.label.trk8",
           "match": "^\\s*[A-Za-z_][A-Za-z0-9_]*\\s*:"
         }
       ]
