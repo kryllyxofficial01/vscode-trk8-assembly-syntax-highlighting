@@ -2,7 +2,7 @@
   "name": "trk8-assembly",
   "displayName": "TRK8 Assembly",
   "description": "Syntax highlighting and language support for TRK8 assembly code.",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "publisher": "kryllyxofficial01",
   "license": "MIT",
   "categories": ["Languages"],
