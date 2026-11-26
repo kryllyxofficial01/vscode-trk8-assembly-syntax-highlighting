@@ -62,7 +62,7 @@
     "instructions": {
       "patterns": [
         {
-          "name": "entity.name.function.instruction.trk8",
+          "name": "keyword.control.flow.trk8",
           "match": "(?i)\\b(?:mov|lda|stb|ldb|push|pop|adc|and|or|not|cmp|nop|jmp|bne|bca|bze|hlt)\\b"
         }
       ]
