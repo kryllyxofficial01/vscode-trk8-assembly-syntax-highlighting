@@ -22,7 +22,7 @@
     "labels": {
       "patterns": [
         {
-          "name": "entity.name.function.label.trk8",
+          "name": "constant.other.label.trk8",
           "match": "^\\s*[A-Za-z_][A-Za-z0-9_]*\\s*:"
         }
       ]
@@ -62,12 +62,8 @@
     "instructions": {
       "patterns": [
         {
-          "name": "keyword.control.flow.trk8",
-          "match": "(?i)\\b(?:jmp|bne|bca|bze|hlt)\\b"
-        },
-        {
-          "name": "keyword.operator.word.trk8",
-          "match": "(?i)\\b(?:mov|lda|stb|ldb|push|pop|adc|and|or|not|cmp|nop)\\b"
+          "name": "entity.name.function.instruction.trk8",
+          "match": "(?i)\\b(?:mov|lda|stb|ldb|push|pop|adc|and|or|not|cmp|nop|jmp|bne|bca|bze|hlt)\\b"
         }
       ]
     }
